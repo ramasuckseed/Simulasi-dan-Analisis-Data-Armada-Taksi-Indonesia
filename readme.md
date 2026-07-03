@@ -1,9 +1,12 @@
-# 🚖 Blue Bird Fleet Financial Dashboard – Simulasi & Analisis Data Armada
+# 🚖 Taxi Fleet Financial Dashboard – Simulasi & Analisis Data Armada
 
 Proyek ini menyediakan rangkaian skrip Python untuk:
 1. **Membangkitkan 500.000 data dummy** operasional armada taksi (anggaran dan realisasi).
 2. **Menganalisis kinerja keuangan** secara agregat (per tipe kendaraan dan per pool).
 3. **Melakukan simulasi skenario** (sensitivitas harga BBM, tarif EV, dan *forecasting* 6 bulan) untuk mendukung keputusan strategis CFO.
+
+⚠️ Disclaimer: This dataset is entirely synthetic (generated via statistical distribution). It does not represent real operational data of any specific company. This project is strictly for academic portfolio demonstration.
+
 
 ---
 
